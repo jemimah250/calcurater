@@ -1,6 +1,6 @@
 const a=(process.argv[2]);
 const b=(process.argv[3]);
-const sum=a+b;
+const sum=a+b+7;
 const division=a/b;
 const multiply=a*b;
 const modulus=a%b
